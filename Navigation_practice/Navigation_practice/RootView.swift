@@ -16,7 +16,7 @@ struct RootView: View {
             }
             
             Tab("EX02", systemImage: "2.circle") {
-                Text("VALUE")
+                ValueDestinationExampleFor()
             }
             
             Tab("EX03", systemImage: "3.circle") {

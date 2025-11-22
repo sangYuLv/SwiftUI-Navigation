@@ -10,8 +10,8 @@ import SwiftUI
 struct ViewDestinationExample: View {
     
     var body: some View {
-        VStack(spacing: 15) {
-            NavigationStack {
+        NavigationStack {
+            VStack(spacing: 15) {
                 Group {
                     NavigationLink {
                         OperatorView(operatorType: .plus) // 목적지 뷰
