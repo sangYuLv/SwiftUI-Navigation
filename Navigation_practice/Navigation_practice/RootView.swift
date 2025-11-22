@@ -22,6 +22,10 @@ struct RootView: View {
             Tab("EX03", systemImage: "3.circle") {
                 ValueDestinationExampleItem()
             }
+            
+            Tab("EX04", systemImage: "4.circle") {
+                NavigationPathExample()
+            }
         }
     }
     
