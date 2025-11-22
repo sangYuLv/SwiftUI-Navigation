@@ -14,9 +14,9 @@ struct ViewDestinationExample: View {
             NavigationStack {
                 Group {
                     NavigationLink {
-                        OperatorView(operatorType: .plus)
+                        OperatorView(operatorType: .plus) // 목적지 뷰
                     } label: {
-                        Text("PLUS")
+                        Text("PLUS") // 링크에 표시될 뷰
                     }
                     
                     NavigationLink {
