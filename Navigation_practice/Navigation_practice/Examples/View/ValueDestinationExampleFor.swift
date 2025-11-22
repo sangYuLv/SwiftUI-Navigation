@@ -25,10 +25,10 @@ struct ValueDestinationExampleFor: View {
                 }
             }
             .navigationDestination(for: WeatherType.self) { weather in
-                WeatherView(weather: weather)
+                IconView(icon: weather.rawValue)
             }
             .navigationDestination(for: TimeSlotType.self) { slot in
-                TimeSlotView(timeSlot: slot)
+                IconView(icon: slot.rawValue)
             }
             .navigationTitle("Example 02")
         }

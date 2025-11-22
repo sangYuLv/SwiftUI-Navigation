@@ -20,7 +20,7 @@ struct ValueDestinationExampleItem: View {
                 customButton(with: .dance)
             }
             .navigationDestination(item: $person) { state in
-                PersonView(person: state)
+                IconView(icon: state.rawValue)
             }
             .navigationTitle("Example 03")
         }

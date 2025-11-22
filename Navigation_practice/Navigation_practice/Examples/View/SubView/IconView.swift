@@ -1,5 +1,5 @@
 //
-//  PersonView.swift
+//  IconView.swift
 //  Navigation_practice
 //
 //  Created by 이상유 on 2025-11-23.
@@ -7,12 +7,12 @@
 
 import SwiftUI
 
-struct PersonView: View {
+struct IconView: View {
     
-    var person: PersonState
+    var icon: String
     
     var body: some View {
-        Image(systemName: person.rawValue)
+        Image(systemName: "\(icon)")
             .font(.system(size: 100))
     }
     

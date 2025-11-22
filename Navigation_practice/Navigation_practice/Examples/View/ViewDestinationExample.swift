@@ -14,25 +14,25 @@ struct ViewDestinationExample: View {
             VStack(spacing: 15) {
                 Group {
                     NavigationLink {
-                        OperatorView(operatorType: .plus) // 목적지 뷰
+                        IconView(icon: OperatorSymbol.plus.rawValue) // 목적지 뷰
                     } label: {
                         Text("PLUS") // 링크에 표시될 뷰
                     }
                     
                     NavigationLink {
-                        OperatorView(operatorType: .minus)
+                        IconView(icon: OperatorSymbol.minus.rawValue)
                     } label: {
                         Text("MINUS")
                     }
                     
                     NavigationLink {
-                        OperatorView(operatorType: .divide)
+                        IconView(icon: OperatorSymbol.divide.rawValue)
                     } label: {
                         Text("DIVIDE")
                     }
                     
                     NavigationLink {
-                        OperatorView(operatorType: .multiply)
+                        IconView(icon: OperatorSymbol.multiply.rawValue)
                     } label: {
                         Text("MULTIPLY")
                     }
