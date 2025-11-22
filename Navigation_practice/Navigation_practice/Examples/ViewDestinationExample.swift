@@ -37,10 +37,10 @@ struct ViewDestinationExample: View {
                         Text("MULTIPLY")
                     }
                 }
-                .padding(4)
+                .padding(8)
                 .background(Color(.black))
                 .foregroundStyle(.gray)
-                .clipShape(RoundedRectangle(cornerRadius: 20))
+                .clipShape(RoundedRectangle(cornerRadius: 12))
                 .navigationTitle("Example 01")
             }
         }
