@@ -5,8 +5,8 @@
 //  Created by 이상유 on 2025-11-23.
 //
 
-
-enum PersonState: String, Hashable {
+enum PersonState: String, CategoryType {
+    
     case run = "figure.run"
     case dance = "figure.dance"
     
@@ -16,4 +16,15 @@ enum PersonState: String, Hashable {
         case .dance: return "DANCE"
         }
     }
+    
+    var next: PersonState {
+        
+        switch self {
+        case .run:
+            return .dance
+        case .dance:
+            return .run
+        }
+    }
+    
 }
