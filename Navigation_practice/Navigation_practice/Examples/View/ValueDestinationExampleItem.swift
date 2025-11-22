@@ -41,29 +41,6 @@ struct ValueDestinationExampleItem: View {
     
 }
 
-struct PersonView: View {
-    
-    var person: PersonState
-    
-    var body: some View {
-        Image(systemName: person.rawValue)
-            .font(.system(size: 100))
-    }
-    
-}
-
-enum PersonState: String, Hashable {
-    case run = "figure.run"
-    case dance = "figure.dance"
-    
-    var description: String {
-        switch self {
-        case .run: return "RUN"
-        case .dance: return "DANCE"
-        }
-    }
-}
-
 #Preview {
     ValueDestinationExampleItem()
 }

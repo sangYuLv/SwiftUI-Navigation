@@ -1,0 +1,19 @@
+//
+//  PersonState.swift
+//  Navigation_practice
+//
+//  Created by 이상유 on 2025-11-23.
+//
+
+
+enum PersonState: String, Hashable {
+    case run = "figure.run"
+    case dance = "figure.dance"
+    
+    var description: String {
+        switch self {
+        case .run: return "RUN"
+        case .dance: return "DANCE"
+        }
+    }
+}

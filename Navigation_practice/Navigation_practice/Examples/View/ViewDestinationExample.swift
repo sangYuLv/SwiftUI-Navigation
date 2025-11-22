@@ -48,24 +48,6 @@ struct ViewDestinationExample: View {
     
 }
 
-struct OperatorView: View {
-    
-    var operatorType: OperatorSymbol
-    
-    var body: some View {
-        Image(systemName: "\(operatorType.rawValue)")
-            .font(.system(size: 60))
-    }
-    
-}
-
-enum OperatorSymbol: String {
-    case plus = "plus.circle"
-    case minus = "minus.circle"
-    case divide = "divide.circle"
-    case multiply = "multiply.circle"
-}
-
 #Preview {
     ViewDestinationExample()
 }
